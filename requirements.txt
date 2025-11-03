@@ -1,0 +1,4 @@
+ultralytics
+ipython
+opencv-python
+torch
